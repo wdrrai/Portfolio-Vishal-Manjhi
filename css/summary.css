@@ -1,0 +1,10 @@
+/* summary.html only */
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 72px; }
+.two p { margin: 16px 0 24px; font-size: 18px; color: var(--soft); max-width: 50ch; }
+.two li { padding: 14px 0; border-top: 1px solid var(--line); font: 600 20px/1.3 var(--head); }
+.two article:first-child h2 { color: var(--rani); }
+.note { display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between; padding-block: 44px; }
+.note p { font: 600 clamp(22px, 2.4vw, 30px)/1.25 var(--head); }
+.note .btn { color: var(--deep); }
+.note .btn:hover { color: #fff; }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }

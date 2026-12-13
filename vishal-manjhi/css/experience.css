@@ -1,0 +1,13 @@
+/* experience.html only */
+.role { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 24px 72px; align-items: start; }
+.role + .role { border-top: 1px solid var(--line); }
+.side { position: sticky; top: 28px; }
+.side .stone { border: 2px solid var(--ink); }
+.at { margin-top: 12px; font-size: 20px; font-weight: 700; }
+.when { color: var(--soft); }
+.role ul { margin-top: 22px; }
+.role li { padding: 13px 0 11px; border-top: 1px solid var(--line); font-size: 18px; }
+.role dl { margin-top: 24px; background: var(--yellow); padding: 12px 26px; }
+.role dl div { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 2px 20px; padding: 10px 0; }
+.role dt { font-weight: 700; }
+@media (max-width: 760px) { .role, .role dl div { grid-template-columns: minmax(0, 1fr); } .side { position: static; } .role dl { padding-inline: 18px; } }

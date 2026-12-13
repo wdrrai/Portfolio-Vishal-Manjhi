@@ -1,0 +1,12 @@
+/* locations.html only */
+.atlas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px 56px; align-items: center; padding-top: 12px; padding-bottom: 40px; }
+.atlas svg { max-width: 640px; margin-inline: auto; }
+.atlas ul { margin-top: 28px; }
+.atlas li { padding: 18px 14px 15px; margin-inline: -14px; border-top: 2px solid var(--ink); }
+.atlas li:target { background: #fff; }
+.atlas h2 { font-size: 25px; }
+.atlas li p { margin-top: 4px; }
+.net { margin-top: 18px; font-size: 20px; max-width: 64ch; }
+.fine { margin-top: 28px; font-size: 15px; color: #d4d7da; }
+@media (min-width: 761px) { .atlas li { scroll-margin-top: 80vh; } }
+@media (max-width: 760px) { .atlas { grid-template-columns: minmax(0, 1fr); } }

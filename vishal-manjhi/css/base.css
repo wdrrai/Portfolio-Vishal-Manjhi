@@ -1,0 +1,63 @@
+/* Shared by every page: colours, type, header, footer, map. */
+:root {
+  color-scheme: light;
+  --yellow: #ffc81f;   /* kilometre-stone yellow */
+  --road: #2b2e31;     /* asphalt */
+  --ink: #1b1d1f;
+  --soft: #55595d;
+  --sign: #00653b;     /* highway-sign green, used sparingly */
+  --line: #d5d7d9;
+  --font: "Overpass", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.6 var(--font); overflow-x: clip; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { line-height: 1.1; font-weight: 800; text-wrap: balance; letter-spacing: -.015em; }
+h1 { font-size: clamp(40px, 5.2vw, 66px); }
+h2 { font-size: clamp(28px, 3.2vw, 40px); }
+h3 { font-size: 22px; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--sign); outline-offset: 3px; }
+.band { padding: clamp(44px, 6vw, 88px) max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.yellow { background: var(--yellow); }
+.road { background: var(--road); color: #fff; }
+.road :focus-visible, .foot :focus-visible { outline-color: var(--yellow); }
+
+.top { background: var(--yellow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; padding: 14px max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.name { font-size: 22px; font-weight: 800; line-height: 44px; text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.top nav a { line-height: 44px; font-weight: 600; font-size: 16px; text-decoration: none; }
+.top nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; padding: 12px 24px 9px; border: 2px solid var(--ink); border-radius: 8px; font-weight: 700; text-decoration: none; }
+.btn.main { background: var(--ink); color: #fff; }
+.btn:hover { background: var(--sign); border-color: var(--sign); color: #fff; }
+
+.lede { padding-top: clamp(24px, 4vw, 52px); }
+.lede p { margin-top: 16px; max-width: 60ch; font-size: 19px; }
+
+.foot { background: var(--ink); color: #fff; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 32px; padding: 26px max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.foot a { line-height: 44px; overflow-wrap: anywhere; }
+.foot div { display: flex; flex-wrap: wrap; gap: 0 26px; }
+
+/* Kilometre stone: yellow cap, white body */
+.stone { width: 210px; max-width: 100%; border-radius: 105px 105px 6px 6px; overflow: hidden; background: #fff; color: var(--ink); text-align: center; box-shadow: inset -12px 0 0 #0000001a; }
+.stone b { display: block; background: var(--yellow); padding: 42px 28px 10px; font-size: 25px; line-height: 1.2; font-weight: 800; box-shadow: inset -12px 0 0 #0000001a; }
+.stone span { display: block; padding: 16px 16px 20px; font-size: 46px; line-height: 1; font-weight: 800; }
+
+/* Map */
+svg[data-india] { display: block; width: 100%; height: auto; }
+.dots { fill: #bd8600; }
+.far { fill: var(--ink); }
+.route { fill: none; stroke: var(--ink); stroke-width: 3; stroke-dasharray: 11 8; }
+.lead { stroke: var(--ink); stroke-width: 1.5; }
+.pin { fill: #fff; stroke: var(--ink); stroke-width: 4; }
+.hub .pin { fill: var(--sign); stroke: #fff; }
+.place text { font: 800 23px var(--font); fill: var(--ink); }
+.place .sub { font-size: 16px; font-weight: 400; }
+.place:hover text { text-decoration: underline; }
+@media (max-width: 600px) { .place text { font-size: 28px; } .place .sub { font-size: 23px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

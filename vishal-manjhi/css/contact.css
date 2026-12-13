@@ -1,0 +1,7 @@
+/* contact.html only */
+.ways li { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 2px 32px; align-items: baseline; padding: 26px 0 22px; border-top: 1px solid var(--line); }
+.ways li:first-child { border-top: 8px solid var(--yellow); }
+.ways span { font-size: 18px; color: var(--soft); }
+.ways a { font-size: clamp(21px, 3.4vw, 42px); line-height: 1.2; font-weight: 800; text-decoration-color: var(--yellow); text-decoration-thickness: 4px; overflow-wrap: anywhere; }
+.ways a:hover { color: var(--sign); }
+@media (max-width: 640px) { .ways li { grid-template-columns: minmax(0, 1fr); } }

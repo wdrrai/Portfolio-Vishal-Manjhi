@@ -1,0 +1,7 @@
+/* education.html only */
+.deg li { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px 48px; align-items: center; padding: clamp(28px, 4vw, 52px) 0; border-top: 1px solid var(--line); }
+.deg li:first-child { border-top: 8px solid var(--yellow); }
+.deg div p { margin-top: 8px; font-size: 20px; color: var(--soft); }
+.yr { font-size: clamp(64px, 9vw, 120px); line-height: 1; font-weight: 800; letter-spacing: -.03em; }
+.yr span { display: block; font-size: 17px; line-height: 1.5; font-weight: 600; letter-spacing: 0; color: var(--sign); }
+@media (max-width: 640px) { .deg li { grid-template-columns: minmax(0, 1fr); } }

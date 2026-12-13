@@ -1,0 +1,8 @@
+/* summary.html only */
+.points > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 8px 56px; padding: 32px 0; border-top: 1px solid var(--line); }
+.points > div:first-child { border-top: 8px solid var(--yellow); }
+.points p { font-size: 20px; }
+.cv { display: flex; flex-wrap: wrap; gap: 20px 48px; justify-content: space-between; align-items: center; padding-block: 44px; }
+.cv .btn { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
+.cv .btn:hover { background: #fff; border-color: #fff; }
+@media (max-width: 700px) { .points > div { grid-template-columns: minmax(0, 1fr); } }

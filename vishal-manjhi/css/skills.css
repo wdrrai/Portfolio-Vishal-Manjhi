@@ -1,0 +1,10 @@
+/* skills.html only */
+.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 48px; }
+.groups article { border-top: 8px solid var(--yellow); padding-top: 22px; }
+.groups h2 { font-size: 28px; }
+.groups ul { margin-top: 16px; }
+.groups li { padding: 12px 0 9px; border-top: 1px solid var(--line); font-size: 18px; font-weight: 600; }
+.groups li:first-child { border: 0; }
+.tools { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
+.tools li { background: var(--yellow); color: var(--ink); border-radius: 8px; padding: 12px 20px 9px; font-size: 19px; font-weight: 700; }
+@media (max-width: 860px) { .groups { grid-template-columns: minmax(0, 1fr); } }

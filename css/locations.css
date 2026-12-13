@@ -1,0 +1,21 @@
+/* locations.html only */
+.atlas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px 56px; align-items: center; padding-top: 16px; padding-bottom: 48px; }
+.atlas h1 { font-size: clamp(38px, 4.6vw, 60px); }
+.atlas ul { margin-top: 28px; }
+.atlas svg { max-width: 680px; margin-inline: auto; }
+.spot { padding: 18px 14px; margin-inline: -14px; border-top: 1px solid #2f7486; transition: background .2s; }
+.spot h2 { font-size: 26px; }
+.spot p { margin-top: 6px; color: #d6ecf0; max-width: 52ch; }
+.spot.on, .spot:target { background: #0d5d73; }
+.sub2 { margin-top: 12px; color: var(--soft); font-size: 18px; }
+.schemes { margin-top: 30px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 36px; }
+.schemes li { border-top: 3px solid var(--deep); padding-top: 16px; }
+.schemes h3 { font-size: 28px; }
+.schemes p { margin-top: 8px; }
+.schemes p:last-child { color: var(--soft); }
+.fine { margin-top: 36px; font-size: 15px; color: var(--soft); }
+@media (max-width: 900px) { .schemes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .atlas { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 460px) { .schemes { grid-template-columns: minmax(0, 1fr); } }
+/* arriving from a map pin: keep the heading and map in view on wide screens */
+@media (min-width: 761px) { .spot { scroll-margin-top: 80vh; } }

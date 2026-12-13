@@ -1,0 +1,68 @@
+/* Shared by every page: colours, type, header, footer, map. */
+:root {
+  color-scheme: light;
+  --deep: #07485a;      /* peacock */
+  --deeper: #053643;
+  --pale: #dcf1f3;
+  --white: #fff;
+  --ink: #0d2a33;
+  --soft: #45616b;
+  --rani: #cf1f5c;      /* accent on white */
+  --rani-lit: #ff7ba5;  /* accent on peacock */
+  --line: #c5dade;
+  --head: "Anek Latin", "Segoe UI", sans-serif;
+  --body: "Mukta", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 400 17px/1.6 var(--body); overflow-x: clip; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(40px, 5.4vw, 68px); font-weight: 700; letter-spacing: -.015em; }
+h2 { font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; letter-spacing: -.01em; }
+h3 { font-size: 23px; font-weight: 600; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--rani); outline-offset: 3px; border-radius: 3px; }
+
+.band { padding: clamp(44px, 6vw, 88px) max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.deep { background: var(--deep); color: var(--white); }
+.pale { background: var(--pale); }
+.deep :focus-visible, .top :focus-visible { outline-color: var(--rani-lit); }
+
+.top { background: var(--deep); color: var(--white); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px;
+  padding: 14px max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.name { font: 700 23px/44px var(--head); text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.top nav a { font-size: 16px; line-height: 44px; text-decoration: none; }
+.top nav a:hover, .name:hover { text-decoration: underline; text-decoration-color: var(--rani-lit); text-decoration-thickness: 2px; }
+
+.btn { display: inline-block; padding: 11px 24px; border-radius: 6px; font-weight: 600; text-decoration: none; border: 2px solid currentColor; }
+.btn.main { background: var(--white); color: var(--deep); border-color: var(--white); }
+.btn:hover { background: var(--rani); border-color: var(--rani); color: var(--white); }
+
+/* Title block on the single-topic pages */
+.lede { padding-top: clamp(28px, 4vw, 56px); }
+.lede p { margin-top: 18px; max-width: 62ch; font-size: 19px; color: #d6ecf0; }
+
+.foot { background: var(--deeper); color: var(--white); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px;
+  padding: 28px max(5vw, 18px, calc((100vw - 1240px) / 2)); }
+.foot a { line-height: 44px; overflow-wrap: anywhere; }
+.foot div { display: flex; flex-wrap: wrap; gap: 0 26px; }
+
+/* Map of India */
+svg[data-india] { display: block; width: 100%; height: auto; }
+.dots { fill: #4f97a8; }
+.area { fill: var(--rani-lit); transition: fill .2s; }
+.lead { stroke: #fff; stroke-width: 1.5; fill: none; opacity: .75; }
+.pin { fill: #fff; stroke: var(--rani); stroke-width: 4; transition: r .2s; }
+.place text { fill: #fff; font: 600 21px var(--head); }
+.place .sub { font: 400 16px var(--body); fill: #d6ecf0; }
+.place:hover .area, .place.on .area { fill: #fff; }
+.place:hover .pin, .place.on .pin { r: 10px; }
+@media (max-width: 600px) {
+  .place text { font-size: 27px; }
+  .place .sub { font-size: 23px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+@media print { .top nav, .foot { display: none; } }
